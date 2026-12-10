@@ -1,3 +1,5 @@
+let nome = "Turma";
+alert("Olá " + nome);
 //vamos apresentar-vos o JavaScript!
 /*
   O JavaScript é uma linguagem de programação multiplataforma, principalmente utilizada para tornar as páginas Web interativas e dinâmicas. Permite, por exemplo, criar animações,
